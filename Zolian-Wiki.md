@@ -1,6 +1,7 @@
 These pages serve as a reference point for future and current developers, and collaborators. The scope is to encompass all toolsets used within the environment. Walkthrough setup, and troubleshooting APIs for which the environment is dependent on. 
 
 # Developers
+This section is for anyone who wishes to start their own server using Zolian, or wishes to contribute to the current base. This will walk you through the tech stacks and help you setup the database required. 
 ## Development Setup
 * Requirements
 * Source 
@@ -13,6 +14,7 @@ These pages serve as a reference point for future and current developers, and co
 * API Microsoft App Center Walkthrough
 
 # Contributors & Content Makers
+This section is for content creators and contributors who wish to make quests, sprites, and maps. It walks through the correct ways to load palettes into Aseprite and Gimp. As well as teaching methods on how to animate sprites and incorporate them into dats. 
 ## Tools
 * DAL
 * Hades Extractor
