@@ -1,4 +1,5 @@
-# Welcome to the Zolian wiki!
+# Zolian Wiki
+These pages serve as a reference point for future and current developers, and collaborators. The scope is to encompass all toolsets used within the environment. Walkthrough setup, and troubleshooting APIs for which the environment is dependent on. 
 
 ## Development Setup
 * Requirements
