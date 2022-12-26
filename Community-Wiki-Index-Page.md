@@ -7,7 +7,7 @@ This section is for anyone who wishes to start their own server using Zolian, or
 * [Source](https://github.com/FallenDev/Zolian/wiki/Source)
 * [Database](https://github.com/FallenDev/Zolian/wiki/Database)
 * [Configuration](https://github.com/FallenDev/Zolian/wiki/Configuration)
-* Starting the server
+* [Starting the server](https://github.com/FallenDev/Zolian/wiki/Starting-the-server)
 
 ## Troubleshooting APIs
 * API IPDB Abuse Walkthrough
