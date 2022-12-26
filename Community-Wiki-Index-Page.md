@@ -6,7 +6,7 @@ This section is for anyone who wishes to start their own server using Zolian, or
 * [Requirements](https://github.com/FallenDev/Zolian/wiki/Requirements)
 * [Source](https://github.com/FallenDev/Zolian/wiki/Source)
 * [Database](https://github.com/FallenDev/Zolian/wiki/Database)
-* Configuration
+* [Configuration](https://github.com/FallenDev/Zolian/wiki/Configuration)
 * Starting the server
 
 ## Troubleshooting APIs
