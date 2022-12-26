@@ -10,7 +10,7 @@ This section is for anyone who wishes to start their own server using Zolian, or
 * [Starting the server](https://github.com/FallenDev/Zolian/wiki/Starting-the-server)
 
 ## Troubleshooting APIs
-* API IPDB Abuse Walkthrough
+* [API IPDB Abuse Walkthrough](https://github.com/FallenDev/Zolian/wiki/IPDB---API)
 * API Microsoft App Center Walkthrough
 
 # Contributors & Content Makers
