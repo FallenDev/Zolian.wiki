@@ -4,7 +4,7 @@ These pages serve as a reference point for future and current developers, and co
 This section is for anyone who wishes to start their own server using Zolian, or wishes to contribute to the current base. This will walk you through the tech stacks and help you setup the database required. 
 ## Development Setup
 * [Requirements](https://github.com/FallenDev/Zolian/wiki/Requirements)
-* Source 
+* [Source](https://github.com/FallenDev/Zolian/wiki/Source)
 * Database
 * Configuration
 * Starting the server
