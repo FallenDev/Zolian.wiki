@@ -11,7 +11,7 @@ This section is for anyone who wishes to start their own server using Zolian, or
 
 ## Troubleshooting APIs
 * [API IPDB Abuse Walkthrough](https://github.com/FallenDev/Zolian/wiki/IPDB---API)
-* API Microsoft App Center Walkthrough
+* [API Microsoft App Center Walkthrough](https://github.com/FallenDev/Zolian/wiki/Microsoft-App-Center---API)
 
 # Contributors & Content Makers
 This section is for content creators and contributors who wish to make quests, sprites, and maps. It walks through the correct ways to load palettes into Aseprite and Gimp. As well as teaching methods on how to animate sprites and incorporate them into dats. 
