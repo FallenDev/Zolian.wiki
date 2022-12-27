@@ -17,5 +17,5 @@ If you receive the error in your logs "The parameter \"@Pass\" does not have the
 * Under "Security" Click "Always Encrypted Keys", then delete your Encryption Keys followed by your Master Keys. (You will create new ones)
 * Replay steps 3 & 4
 * Open a new Query window and run the command:
-`EXEC sp_refresh_parameter_encryption [PasswordSave];
+`EXEC sp_refresh_parameter_encryption [PasswordSave];`
   `GO`
