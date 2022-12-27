@@ -18,4 +18,4 @@ If you receive the error in your logs "The parameter \"@Pass\" does not have the
 * Replay steps 3 & 4
 * Open a new Query window and run the command:
 > EXEC sp_refresh_parameter_encryption [PasswordSave];
-  - GO
+> > GO
