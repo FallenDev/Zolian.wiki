@@ -7,11 +7,11 @@ These pages serve as a reference point for future and current developers, and co
 ## Developers
 This section is for anyone who wishes to start their own server using Zolian, or wishes to contribute to the current base. This will walk you through the tech stacks and help you setup the database required. 
 ### Development Setup
-* [Requirements](https://github.com/FallenDev/Zolian/wiki/Requirements)
-* [Source](https://github.com/FallenDev/Zolian/wiki/Source)
-* [Database](https://github.com/FallenDev/Zolian/wiki/Database)
-* [Configuration](https://github.com/FallenDev/Zolian/wiki/Configuration)
-* [Starting the server](https://github.com/FallenDev/Zolian/wiki/Starting-the-server)
+1. [Requirements](https://github.com/FallenDev/Zolian/wiki/Requirements)
+2. [Source](https://github.com/FallenDev/Zolian/wiki/Source)
+3. [Database](https://github.com/FallenDev/Zolian/wiki/Database)
+4. [Configuration](https://github.com/FallenDev/Zolian/wiki/Configuration)
+5. [Starting the server](https://github.com/FallenDev/Zolian/wiki/Starting-the-server)
 
 ### Troubleshooting APIs
 * [API IPDB Abuse Walkthrough](https://github.com/FallenDev/Zolian/wiki/IPDB---API)
