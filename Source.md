@@ -1,10 +1,10 @@
 ## Server.Configurations
 
-- While installing, ensure these two modules are selected   
+- asdf  
 
 ## Zolian.AlwaysOn
 
-- Download the latest .NET 7 x64 SDK as shown
+- asdf
 
 ## Zolian.GameServer
 
