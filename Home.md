@@ -20,12 +20,13 @@ This section is for anyone who wishes to start their own server using Zolian, or
 ## Contributors & Content Makers
 This section is for content creators and contributors who wish to make quests, sprites, and maps. It walks through the correct ways to load palettes into Aseprite and Gimp. As well as teaching methods on how to animate sprites and incorporate them into dats. 
 ### Tools
-* DAL
-* Hades Extractor
-* DA Data Viewer
-* Map Editor
+* DAL - Placeholder until I upload this
+* Hades Extractor - https://www.thebucknetwork.com/content/Hades.ArchiveTools.zip
+* DA Data Viewer - https://www.thebucknetwork.com/content/DADataViewer.7z
+* Map Editor - https://www.thebucknetwork.com/content/MapEditor.7z
 
 ### Sprite Editing
-* Aseprite
-* Gimp
-* BMP2EPF
+* SPF Converter - https://www.thebucknetwork.com/content/SPFverter.7z
+* EPF/MPF Converter - https://www.thebucknetwork.com/content/bmp2epf.exe
+* Aseprite - https://www.aseprite.org/
+* Gimp - https://www.gimp.org/
