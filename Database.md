@@ -23,4 +23,7 @@ If you receive the error in your logs "The parameter \"@Pass\" does not have the
 `GO`    
 `EXEC sp_refresh_parameter_encryption [StoredProcedureName];`    
 `GO`
+> PlayerCreation  
+PasswordSave  
+PlayerSecurity
 * This will update the stored procedure to use the new Encryption key created. For further explanation, see: https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-refresh-parameter-encryption-transact-sql?view=sql-server-ver16 
