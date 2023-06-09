@@ -4,7 +4,7 @@ You will also need to setup the SQL Server during install. Make sure you leave t
 
 1. Install .bak files on SQL Server (Zolian, ZolianAbilities, ZolianMaps, ZolianMonsters, ZolianMundanes, ZolianPlayers) 
  > Right click "Databases", and click "Restore Database". This will allow you to install the .bak files mentioned above.
-2. ZolianPlayers will need to be populated; Run: https://github.com/FallenDev/Zolian/blob/master/Server.Configurations/PlayersDatabaseBuild.sql
+2. ZolianPlayers will need to be populated; Run: https://github.com/FallenDev/Zolian/blob/master/Server.Configurations/ZolianPlayers/PlayersDatabaseBuild.sql
 3. Passwords need to be encrypted at rest, and the column will need to be encrypted with a local key.
    - Open "ZolianPlayers", Open Tables, Right click "dbo.Players", Click Encrypt Columns.
    - Click Column Selection, Click next to dbo.Players, Click Password.
