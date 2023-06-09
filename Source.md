@@ -16,4 +16,5 @@
 - Test project that is aimed to test various mathematical equations to ensure their proper function
 
 ## Releases
-Database is a compiled compressed file of files used with SQL Server. The database files contained, are not password protected and are capable of being modified for your own use. 
+Please see the Wiki for database, the below greyed text relates to an older process which is no longer valid, but viewable for curious minds
+> Database is a compiled compressed file of files used with SQL Server. The database files contained, are not password protected and are capable of being modified for your own use. 
