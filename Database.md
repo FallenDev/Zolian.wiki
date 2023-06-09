@@ -16,6 +16,8 @@ You will also need to setup the SQL Server during install. Make sure you leave t
 > Also, if you don't wish to encrypt passwords-at-rest, you can do that as well. Just make sure you enable it in your production environment to protect your users.
 
 If you receive the error in your logs "The parameter \"@Pass\" does not have the same encryption information" upon login. It may be one of your stored procedures were created using a different encryption. Or you tried setting this up before and failed, and it has some information stored somewhere that's now stale. To alleviate this, you'll need to update each of the stored procedures that hit the password column.
+![image](https://github.com/FallenDev/Zolian/assets/12104989/ca2a543a-295f-4d2a-8833-4daf336ec16b)
+
 * Open a new Query window and run the command:  
 `USE [ZolianPlayers]`   
 `GO`    
