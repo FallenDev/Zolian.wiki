@@ -29,3 +29,7 @@ If you receive the error in your logs "The parameter \"@Pass\" does not have the
 PasswordSave  
 PlayerSecurity
 * This will update the stored procedure to use the new Encryption key created. For further explanation, see: https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-refresh-parameter-encryption-transact-sql?view=sql-server-ver16 
+
+# ServerData
+Server data is a folder that hosts your server's boards, maps, and quests. This is metadata that is sent to clients that connect to your server. A zip folder containing such data can be found here: https://github.com/FallenDev/Zolian/releases/tag/v0.0.2  
+When you unzip this folder, you'll need to later update the location in ServerConfig.json. **Take note of this!**
