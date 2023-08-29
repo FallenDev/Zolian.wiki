@@ -4,12 +4,12 @@
 
 ![image](https://user-images.githubusercontent.com/12104989/209752205-1ace627a-4d69-4942-ac5f-c9f30276b68b.png)   
 
-## .NET 7
-[Download - .NET 7 x64](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+## .NET 8
+[Download - .NET 8 x64 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 
-- Download the latest .NET 7 x64 SDK as shown
+- Download and Install the latest .NET 8 x64 SDK & Hosting Bundle as shown
 
-![image](https://user-images.githubusercontent.com/12104989/209752473-76f9a767-94a8-48e6-8c3e-8b75f3f19adb.png)
+![image](https://github.com/FallenDev/Zolian/assets/12104989/7567ac88-e013-4028-8f78-d3393c3a9478)
 
 ## SQL SERVER 2022
 [Download - SQL Server 2022 Dev Edition](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
