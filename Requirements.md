@@ -20,4 +20,4 @@
 ![image](https://user-images.githubusercontent.com/12104989/209753037-0e7bc342-f917-415e-be67-812088347e3e.png)
 
 ## Chaos Networking Layer
-Additionally to Zolian, you will need to download the Chaos Networking Layer. When you open the repository for the first time, you'll see quite a few errors stating it cannot find projects or failed to load projects. These can be found here: [https://github.com/FallenDev/Chaos-Server](Chaos Networking Layer)
+Additionally to Zolian, you will need to download the Chaos Networking Layer. When you open the repository for the first time, you'll see quite a few errors stating it cannot find projects or failed to load projects. These can be found here: [Chaos Networking Layer](https://github.com/FallenDev/Chaos-Server)
