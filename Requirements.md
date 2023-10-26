@@ -9,7 +9,7 @@
 
 - Download and Install the latest .NET 8 x64 SDK & Hosting Bundle as shown
 
-![image](https://github.com/FallenDev/Zolian/assets/12104989/7567ac88-e013-4028-8f78-d3393c3a9478)
+![image](https://github.com/FallenDev/Zolian/assets/12104989/1b67bf80-075a-4904-98f3-1f8599858785)
 
 ## SQL SERVER 2022
 [Download - SQL Server 2022 Dev Edition](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
