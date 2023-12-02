@@ -9,6 +9,6 @@ Upon logging in, you can use slash "/" commands immediately, however I recommend
 
 Once you're ready let's type your first two commands.
 > /give "Death Scythe"  
-> /skill "Two-handed Attack"  
+> /skill "Two-Handed Attack"  
 
 This will give you the GM weapon which boosts your stats so you can survive while administering your server.
