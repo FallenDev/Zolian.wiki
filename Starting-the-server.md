@@ -11,4 +11,4 @@ Once you're ready let's type your first two commands.
 > /give "Death Scythe"  
 > /skill "Two-Handed Attack"  
 
-This will give you the GM weapon which boosts your stats so you can survive while administering your server.
+This will give you the GM weapon which helps you while administering your server.
