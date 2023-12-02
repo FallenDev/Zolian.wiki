@@ -16,7 +16,7 @@ This is updated monthly for patches and security concerns. Use the latest, as th
 [Download - SQL Server 2022 Dev Edition](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
 
 - Download the Developer or Express Edition (either will work)  
-* Walk through the installation process, leave defaults as the server is written to support that, in a later step you will be building out databases which create MDF files at a location of your choice, but for now. Just install SQL SERVER
+* Walk through the installation process, leave defaults as the server is written to support that, in a later step you will be building out databases which create MDF files at a location of your choice, but for now. Just install SQL SERVER  
 ![image](https://user-images.githubusercontent.com/12104989/209753037-0e7bc342-f917-415e-be67-812088347e3e.png)
 
 ## Chaos Networking Layer
