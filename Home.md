@@ -1,5 +1,5 @@
 # Zolian Community Wiki -Setup Guide-  
-Welcome to the Wiki, to move around, please select a topic on the right sidebar.  
+Welcome to the Wiki, for development setup guide, please select a topic on the right sidebar.  
 The server has been written in pure C# .NET and is an emulator of the DOOMVAS v1 (Pascal) engine written by Nexon Inc. 
 
 These pages serve as a reference point for future and current developers, collaborators, curators of sorts. The scope is to encompass all tool-sets used within the environment. Walk-through setup, and troubleshooting APIs for which the environment is dependent on.  
