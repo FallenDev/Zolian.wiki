@@ -16,5 +16,5 @@
 - Test project that is aimed to test various mathematical equations to ensure their proper function
 
 ## Releases
-This is a zipped up file that has all of the Community Board, maps, and quest assets. You will need to download this zip file, extract it and in a later step, point to it in the Server.Configurations
+This is a zipped up file that has all of the maps, default metadata, and quests. You will need to download this zip file, extract it and in a later step, point to it in the Server.Configurations
 > This step takes some technical know-how. But you can do it, opening the server config in visual studio and modifying the json to point to your address and directories isn't hard. It's just the process of getting there that might be new to some.
