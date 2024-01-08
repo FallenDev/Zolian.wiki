@@ -3,7 +3,7 @@ These instructions need to be followed in order to setup the database correctly.
 Pre-requirements: You'll need to install [SSMS](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16)  
 You will also need to setup the SQL Server during install. Make sure you leave the default settings, or you'll have to change your connection strings within the source code. This will need to be installed on your development PC, as well as your production server.  
 
-1. Create databases named (Zolian, ZolianAbilities, ZolianMaps, ZolianMonsters, ZolianMundanes, ZolianPlayers, ZolianWorldMaps)
+1. Create databases named (Zolian, ZolianAbilities, ZolianBoardsMail, ZolianMaps, ZolianMonsters, ZolianMundanes, ZolianPlayers, ZolianWorldMaps)
 * You can do this by logging into SSMS, and right clicking "Database" then "New Database", ensure you follow the naming convention above as the code points to them specifically.  
 ![image](https://github.com/FallenDev/Zolian/assets/12104989/e54e1c9a-8e00-477d-ae3f-27d9f74682c1)
 
