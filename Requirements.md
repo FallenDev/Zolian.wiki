@@ -4,11 +4,11 @@
 
 ![image](https://user-images.githubusercontent.com/12104989/209752205-1ace627a-4d69-4942-ac5f-c9f30276b68b.png)   
 
-## .NET 9  
+## .NET 11 
 This is updated monthly for patches and security concerns. Use the latest, as the repository maintains the latest .NET build  
-[Download - .NET 9 x64 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+[Download - .NET 11 x64 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/11.0)
 
-- .NET 9 x64 SDK and Hosting bundle (Older photo shown of .NET 8)
+- .NET 11 x64 SDK and Hosting bundle (Older photo shown of .NET 8)
 
 ![image](https://github.com/FallenDev/Zolian/assets/12104989/1d44e9d7-05b7-4f82-8d80-1c948336a987)
 
